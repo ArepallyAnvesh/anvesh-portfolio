@@ -12,7 +12,7 @@ Open index.html in a browser, or from this folder run:
 
     python -m http.server 8000
 
-then visit http://localhost:8000
+then visit  https://anvesh-portfolio-phi.vercel.app/
 
 ## Edit
 - Colors and fonts: the :root block at the top of style.css
